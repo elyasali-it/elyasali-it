@@ -1,82 +1,51 @@
-# Hi, I'm Elyasali 👋
-### Network Engineer | CompTIA A+ | Network+ | Security+ | CCNA in Progress
+# Elyas Ali
+IT Specialist building toward Automation Engineer / Systems Engineer / Solutions Engineer — I build the automation that replaces manual IT work.
 
----
-
-## About Me
-
-I'm a Network Engineer based in Columbus, OH. I hold three CompTIA certifications and work hands-on with Cisco networking, Microsoft 365, Azure, and Windows Server environments.
-
-I learn by doing. Every lab I complete gets saved here. Every concept I study becomes a tool I can use on the job.
-
-**Currently focused on:**
-- 📡 CCNA certification — Cisco switching, routing, and network fundamentals
-- 🤖 PowerShell automation for MSP and enterprise environments
-- 🗂️ Building a documented IT portfolio on GitHub
-
----
+## Education
+- B.S. Mathematics — University at Buffalo (SUNY), 2019
 
 ## Certifications
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- Cisco CCNA — in progress
 
-| Certification | Issuer | Status |
-|---|---|---|
-| ✅ CompTIA A+ | CompTIA | Earned |
-| ✅ CompTIA Network+ | CompTIA | Earned |
-| ✅ CompTIA Security+ | CompTIA | Earned |
-| 🎯 CCNA | Cisco | In Progress — daily labs |
+## Featured Projects
 
----
+### PIA — ConnectWise-Integrated Onboarding & Offboarding Automation Platform
+I built and maintain PIA, an automation platform that integrates with ConnectWise to handle Microsoft 365 and Active Directory onboarding, offboarding, password resets, distribution groups, shared mailboxes, and software deployment (Chrome, Edge, Adobe, and more) across **30 clients**, averaging **20–40 endpoints per client**.
 
-## What I'm Building
+- Cut onboarding/offboarding processing time from 2+ hours to 15 minutes per request — an ~87% reduction in manual work.
 
-| Repository | What It Is | Status |
-|---|---|---|
-| [CCNA-Study-Labs](./CCNA-Study-Labs) | Interactive HTML drill tools I built to practice Cisco CLI commands and switching concepts | 🟢 Active |
-| PowerShell-Scripts | Real automation scripts for IT admin and MSP tasks | 🔜 Coming Soon |
-| MSP-Documentation-Templates | Professional network documentation templates | 🔜 Coming Soon |
+### Power Automate Reporting Pipeline
+I designed a pipeline that pulls sales-activity PDFs uploaded to SharePoint, extracts the data, and sends automated daily and weekly summary reports to leadership — no manual reporting required.
 
----
+- Delivers automated reporting on two cadences: **daily summaries for managers** and **weekly roll-ups for leadership** — zero manual report-building required.
 
-## Skills
+### AI Email & Calendar Management Agent
+I built an AI agent using n8n, Power Automate, and OpenAI that automates email drafting/triage and calendar management with human-in-the-loop approval.
 
-**Networking**
-`TCP/IP` `Cisco IOS CLI` `Ethernet Switching` `VLANs` `Subnetting` `DNS` `DHCP` `Packet Tracer`
+- Solves scattered emails and missed follow-ups by converting incoming email into actionable tasks and reminders, and drafting replies for human review.
+- Saves **10–15 hours per week** previously spent manually managing email and calendar.
+- Applies the same automation model to calendar consolidation and scheduling.
 
-**Security**
-`CompTIA Security+` `Network Security Fundamentals` `Access Control` `SSH` `Firewall Concepts`
+### Sales Call Analytics Pipeline — Zapier + Power BI
+I built an automated pipeline that pulls sales call data from Net2Phone, moves it through Zapier, converts the raw JSON into Excel, and loads it into Power BI.
 
-**Systems**
-`Windows Server` `Active Directory` `Microsoft 365` `Azure` `Hyper-V`
+- Built and led training/mentorship sessions for leadership on reading the dashboard, including identifying peak call-performance windows.
+- Dashboard tracks total calls made on a **rolling 7-day view**.
+- Adopted by both the **Sales and Finance teams** to track ongoing call activity.
 
-**Tools & Automation**
-`PowerShell` `Windows Admin Center` `Remote Desktop` `Wireshark` `GitHub`
+## Professional Experience
 
-**Professional**
-`Technical Documentation` `Client Communication` `Independent Field Work` `Troubleshooting`
+### DME — IT Specialist / Managed Services Specialist | 04/2024 – Present
+- Resolve up to **15 support tickets per day** remotely, troubleshooting hardware, software, and network issues.
+- Perform on-site server setups and computer deployments for client infrastructure.
+- Manage onboarding/offboarding tickets for internal and external stakeholders, continuously refining the process.
+- Led the migration of PSA/ticketing data from Autotask to ConnectWise.
+- Built the Sales Call Analytics Pipeline (Net2Phone → Zapier → Power BI), adopted by both Sales and Finance teams.
 
----
-
-## How I Learn
-
-I don't just watch videos. I build tools to force repetition.
-
-The CCNA-Study-Labs repo is a real example — I built two interactive HTML training apps from scratch to practice Cisco IOS commands. One is a quiz, CLI simulator, and reference tool. The other forces you to type every command the required number of reps until your hands remember it, not just your eyes.
-
-That's how I approach every skill: understand the concept, build something with it, repeat until it's automatic.
-
----
-
-## Field & Freelance Work
-
-I take on IT field work through platforms like **Field Nation** and **WorkMarket** — rack and stack, break/fix, network installations, hardware deployments. Real environments, real clients, real documentation.
-
----
-
-## Contact
-
-- 📍 Columbus, OH
-- 📧 Available Upon Request
-
----
-
-*This profile is updated as I complete new labs and earn certifications. Check back often.*
+### U.S. Small Business Administration — IT Specialist | 05/2020 – 03/2024
+- Resolved **10 support tickets per day** for a federal agency.
+- Owned nationwide inventory management — imaged, deployed, and tracked **200–300 laptops per quarter** across **50 states**.
+- Built leadership dashboards tracking ticket volume and daily department activity.
